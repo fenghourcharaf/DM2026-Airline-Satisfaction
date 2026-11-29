@@ -1,0 +1,7 @@
+experiment,choice,F1
+k-NN scaling,Standard (z-score),0.893674255715775
+k-NN scaling,Min-Max,0.8844944904124017
+k-NN scaling,Robust (IQR),0.8740154343477202
+k-NN scaling,None,0.6075467376728511
+rating 0 (logistic regression),own level,0.8570945230006526
+rating 0 (logistic regression),missing,0.8762919427289221

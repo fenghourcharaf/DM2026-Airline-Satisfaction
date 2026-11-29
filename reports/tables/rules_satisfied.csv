@@ -1,0 +1,9 @@
+antecedents,consequents,support,confidence,lift
+"Class=Business, Leg room service=high, Online boarding=high",satisfaction=satisfied,0.2226,0.955980244792785,2.189852811345287
+"Inflight wifi service=low, Leg room service=high, Online boarding=high",satisfaction=satisfied,0.08015,0.9473995271867612,2.1701970614746564
+"Class=Business, Inflight entertainment=high, Online boarding=high",satisfaction=satisfied,0.23665,0.9460323805716571,2.1670653546481664
+"Class=Business, Leg room service=high, Seat comfort=high",satisfaction=satisfied,0.2228,0.9402827600759655,2.1538947659511294
+"Leg room service=high, Online boarding=high, Type of Travel=Business travel",satisfaction=satisfied,0.24535,0.9321808510638299,2.135335817349284
+"Customer Type=Loyal customer, Inflight entertainment=high, Type of Travel=Business travel",satisfaction=satisfied,0.3047,0.9276906682904552,2.125050207972638
+"Class=Business, Inflight entertainment=high, Leg room service=high",satisfaction=satisfied,0.2364,0.9266954135633085,2.12277038956204
+"Inflight entertainment=high, Online boarding=high, Type of Travel=Business travel",satisfaction=satisfied,0.2814,0.9258101661457476,2.120742563614128
